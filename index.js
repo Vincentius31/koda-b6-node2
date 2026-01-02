@@ -1,10 +1,17 @@
 const moment = require('moment')
 
-const inputDate = "01-01-2026";
 const inputFormat = "DD-MM-YYYY";
 const outputFormat = "DD/MM/YYYY";
 
-const momentObj = moment(inputDate, inputFormat);
-const formattedDate = momentObj.format(outputFormat);
+function changeFormatDate(dateInput){
+    if(dateInput){
+        const momentObj = moment(dateInput, inputFormat);
+        const formattedDate = momentObj.format(outputFormat);
+        return formattedDate
+    }
+    else{
+        return "Format tanggal tidak valid"
+    }
+}
 
-console.log(formattedDate);
+console.log(changeFormatDate("01-01-2026"))
