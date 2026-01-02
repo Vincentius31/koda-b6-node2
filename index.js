@@ -9,9 +9,6 @@ function changeFormatDate(dateInput){
         const formattedDate = momentObj.format(outputFormat);
         return formattedDate
     }
-    else{
-        return "Format tanggal tidak valid"
-    }
 }
 
 console.log(changeFormatDate("01-01-2026"))
